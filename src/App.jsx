@@ -66,24 +66,41 @@ function ProjectCard({ project, index = 0 }) {
 function Home() {
   const featured = projects.filter(p => p.featured).slice(0, 4);
   return <main>
-    <section className="hero container">
-      <motion.div className="hero-copy" initial="hidden" animate="show" variants={fade}>
-        <div className="availability"><span className="pulse"/> OPEN TO OPPORTUNITIES <span className="availability-line"/></div>
-        <p className="hero-kicker">HELLO, I'M AYUSH RAJAK</p>
-        <h1>Building digital<br/><span className="gradient-text">experiences</span> that<br/>make an impact<span className="accent-dot">.</span></h1>
-        <p className="hero-description">Full Stack Developer crafting responsive web applications, thoughtful interfaces and practical software solutions.</p>
-        <div className="hero-actions"><ButtonLink to="/projects">Explore my work</ButtonLink><ButtonLink to="/contact" secondary>Let's connect</ButtonLink></div>
-        <div className="hero-meta"><span><MapPin size={15}/>{profile.location}</span><span><Code2 size={15}/>React · Node · MongoDB</span></div>
-      </motion.div>
-      <motion.div className="hero-visual" initial={{ opacity: 0, scale: .92 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: .8 }}>
-        <div className="visual-grid"/>
-        <div className="orbit orbit-one"/><div className="orbit orbit-two"/>
-        <div className="profile-monogram">AR<span>.</span></div>
-        <div className="float-card float-code"><Code2 size={16}/><span>Clean code<br/><b>Thoughtful build</b></span></div>
-        <div className="float-card float-stack"><span className="mini-dot"/> React · Node · AI</div>
-        <div className="visual-caption"><span>DEVELOPER / BUILDER</span><span>INDIA · 2026</span></div>
-      </motion.div>
-    </section>
+   
+<section className="hero container">
+  <motion.div className="hero-copy" initial="hidden" animate="show" variants={fade}>
+    <div className="availability"><span className="pulse"/> OPEN TO OPPORTUNITIES <span className="availability-line"/></div>
+    <p className="hero-kicker">HELLO, I'M AYUSH RAJAK</p>
+    <h1>Building digital<br/><span className="gradient-text">experiences</span> that<br/>make an impact<span className="accent-dot">.</span></h1>
+    <p className="hero-description">Full Stack Developer crafting responsive web applications, thoughtful interfaces and practical software solutions.</p>
+    <div className="hero-actions"><ButtonLink to="/projects">Explore my work</ButtonLink><ButtonLink to="/contact" secondary>Let's connect</ButtonLink></div>
+    <div className="hero-meta"><span><MapPin size={15}/>{profile.location}</span><span><Code2 size={15}/>React · Node · MongoDB</span></div>
+  </motion.div>
+
+  <motion.div className="hero-visual" initial={{ opacity: 0, scale: .92 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: .8 }}>
+    <div className="visual-grid"/>
+    <div className="orbit orbit-one"/><div className="orbit orbit-two"/>
+
+    <div className="profile-monogram">
+      <img
+        src="/ayush-profile.jpeg"
+        alt="Ayush Rajak"
+        style={{
+          width: "103%",
+          height: "102%",
+          objectFit: "cover",
+          objectPosition: "center 25%",
+          borderRadius: "inherit"
+        }}
+      />
+    </div>
+
+    <div className="float-card float-code"><Code2 size={16}/><span>Clean code<br/><b>Thoughtful build</b></span></div>
+    <div className="float-card float-stack"><span className="mini-dot"/> React · Node · AI</div>
+    <div className="visual-caption"><span>DEVELOPER / BUILDER</span><span>INDIA · 2026</span></div>
+  </motion.div>
+</section>
+
 
     <section className="ticker"><div className="ticker-track">{["FULL STACK DEVELOPMENT","REACT & NEXT.JS","API ENGINEERING","MONGODB","PROBLEM SOLVING","AI-POWERED PROJECTS"].concat(["FULL STACK DEVELOPMENT","REACT & NEXT.JS","API ENGINEERING"]).map((t,i)=><span key={i}>{t}<i>✳</i></span>)}</div></section>
 

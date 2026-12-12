@@ -117,6 +117,9 @@ export const projects = [
     ],
     stack: ["React", "Next.js", "Tailwind CSS", "Node.js", "REST APIs", "Python", "MongoDB"],
     repo: "https://github.com/Ayush-rajak-18",
+    live: "https://my-trip-two.vercel.app/",
+    preview: "https://my-trip-two.vercel.app/",
+    
     featured: false,
     status: "Internship project",
     cover: "travel",
